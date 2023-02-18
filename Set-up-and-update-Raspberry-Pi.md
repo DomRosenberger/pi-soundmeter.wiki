@@ -7,3 +7,7 @@ If you have a completely new Raspberry Pi, you will need to install Raspberry Pi
 I would also recommend you set up some advanced options like ssh access via user/password and wifi settings. This will allow you to access the Pi directly after flashing the SD card without having to connect a monitor and keyboard to it.
 
 ![raspberry_pi_click_options](https://user-images.githubusercontent.com/1160957/219878875-432291ba-5294-43c2-a96f-6c5970b6abac.png)
+
+Enable SSH, set username and password
+
+![raspberry_pi_advancded_options2](https://user-images.githubusercontent.com/1160957/219878908-672fa55d-a16e-4308-b546-fa4219fe2319.png)
