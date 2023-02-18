@@ -15,3 +15,7 @@ Enable SSH, set username and password
 ![raspberry_pi_advancded_options2](https://user-images.githubusercontent.com/1160957/219878908-672fa55d-a16e-4308-b546-fa4219fe2319.png)
 
 ## Update your Rasbperry Pi
+
+You can ssh to your pi via your defined username and password.
+
+`ssh pi@ip-address-of-your-raspberry-pi`
