@@ -5,3 +5,4 @@ How to set up a Raspberry PI to measure the sound levels over a period and creat
 1. [Set up and update Raspberry Pi](https://github.com/DomRosenberger/pi-soundmeter/wiki/1.-Set-up-and-update-Raspberry-Pi)
 2. [Install Prometheus and set up linux service](https://github.com/DomRosenberger/pi-soundmeter/wiki/2.-Install-Prometheus-and-set-up-linux-service)
 3. [Python Script to measure sound levels and connect to Prometheus](https://github.com/DomRosenberger/pi-soundmeter/wiki/3.-Python-Script-to-measure-sound-levels-and-connect-to-Prometheus)
+4. [Prometheus http server &amp; web UI](https://github.com/DomRosenberger/pi-soundmeter/wiki/4.-Prometheus-http-server-&-web-UI)
