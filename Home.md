@@ -7,3 +7,4 @@ How to set up a Raspberry PI to measure the sound levels over a period and creat
 3. [Python Script to measure sound levels and connect to Prometheus](https://github.com/DomRosenberger/pi-soundmeter/wiki/3.-Python-Script-to-measure-sound-levels-and-connect-to-Prometheus)
 4. [Prometheus http server &amp; web UI](https://github.com/DomRosenberger/pi-soundmeter/wiki/4.-Prometheus-http-server-&-web-UI)
 5. [Grafana integration of Prometheus Data](https://github.com/DomRosenberger/pi-soundmeter/wiki/5.-Grafana-integration-of-Prometheus-data)
+6. [Grafana Dashboard and Queries](https://github.com/DomRosenberger/pi-soundmeter/wiki/6.-Grafana-Dashboard-and-Queries)
